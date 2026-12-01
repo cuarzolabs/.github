@@ -25,3 +25,7 @@ Despliegue en servidor con Docker, logs, alertas y monitoreo. Cuando el exchange
 ## Stack
 
 Python · Java · TypeScript · Docker · Linux · PostgreSQL · Redis · APIs de exchanges (REST y WebSocket)
+
+## Contacto
+
+📩 [hola@cuarzolabs.com](mailto:hola@cuarzolabs.com): cuéntanos tu estrategia y te respondemos por escrito.
